@@ -1,1 +1,8 @@
-Welcome to the xApi wiki!
+priority:
+    playerfirstjoin:
+        xpermission: 2
+        xsignin: 1
+    playerrankchanged:
+        xpermission: 1
+    playerautorankingchanged:
+        xpermission: 1
