@@ -1,8 +1,24 @@
 priority:
 -  playerfirstjoin:
---    xpermission: 2
---    xsignin: 1
+*    xpermission: 2
+*    xsignin: 1
+
 -  playerrankchanged:
---    xpermission: 1
+*    xpermission: 1
+
 -  playerautorankingchanged:
---    xpermission: 1
+*    xpermission: 1
+
+-  playerpasswordchanged:
+*    xsignin: 1
+
+-  playerpasswordreset:
+*    xsignin: 1
+
+-  playerloggedin:
+*    xsignin: 1
+
+-  maintenanceswitch:
+*    xsignin: 1
+
+updatecheck: true
