@@ -1,7 +1,8 @@
 xManager: -> Configsection for xManager(Web)
--   serverdisplayname: _[Server Displayname]_-> Shown Displayname
--   mainserver: _[true/false]_ -> Server gives basicpermissions
--   startFile: _[start.bat/.sh]_ -> path to your restart.bat/.sh
+*   serverdisplayname: _[Server Displayname]_-> Shown Displayname
+*   mainserver: _[true/false]_ -> Server gives basicpermissions
+*   startFile: _[start.bat/.sh]_ -> path to your restart.bat/.sh
+
 updatecheck: _[true/false]_ -> check for updates on bukkit.com
 versioncheck: _[true/false]_ -> check for updates on bukkit.com
 apikey: _[6929091b-xxxx-4198-xxxx-b9b867c4xxxx]_ -> Apikey for identification with in the other xSeries plugins
