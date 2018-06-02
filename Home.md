@@ -18,4 +18,5 @@ xApi work perfect together with:
 
 ## Help
 [Config](https://github.com/Mark615/xApi/wiki/Config)
-[Config](https://github.com/Mark615/xApi/wiki/Permission)
+
+[Permissions](https://github.com/Mark615/xApi/wiki/Permissions)
